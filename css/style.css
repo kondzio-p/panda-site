@@ -530,8 +530,8 @@ button {
   width: auto;
 }
 
-.hero-ppfworld {
-  height: 16px;
+.hero-rivashield {
+  height: 13px;
   width: auto;
 }
 
@@ -2216,8 +2216,8 @@ html:has(.lightbox[open]) {
   opacity: .85;
 }
 
-.footer-partner-ppfworld {
-  height: 17px;
+.footer-partner-rivashield {
+  height: 13px;
   width: auto;
   opacity: .85;
 }
