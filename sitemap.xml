@@ -90,4 +90,28 @@
 		<changefreq>monthly</changefreq>
 		<priority>0.8</priority>
 	</url>
+	<url>
+		<loc>https://pandadetailing.pl/powloka-hyper-go-torun.html</loc>
+		<lastmod>2026-12-10</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.7</priority>
+	</url>
+	<url>
+		<loc>https://pandadetailing.pl/powloka-hyper-guard-torun.html</loc>
+		<lastmod>2026-12-10</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.7</priority>
+	</url>
+	<url>
+		<loc>https://pandadetailing.pl/powloka-hyper-hero-torun.html</loc>
+		<lastmod>2026-12-10</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.7</priority>
+	</url>
+	<url>
+		<loc>https://pandadetailing.pl/powloka-hyper-prime-torun.html</loc>
+		<lastmod>2026-12-10</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.7</priority>
+	</url>
 </urlset>
