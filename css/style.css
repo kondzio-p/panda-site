@@ -881,13 +881,17 @@ button {
 }
 
 /* linki do podstron usług w opisie sekcji */
-.services-sub a {
+.services-sub a,
+.about-text a,
+.uslugi-hero-sub a {
   color: var(--off-white);
   border-bottom: 1px solid var(--accent-dim);
   transition: color .2s ease;
 }
 
-.services-sub a:hover {
+.services-sub a:hover,
+.about-text a:hover,
+.uslugi-hero-sub a:hover {
   color: var(--accent);
 }
 
